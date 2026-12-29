@@ -1,0 +1,10 @@
+Echte Aufnahmen (optional)
+==========================
+Die App spricht standardmäßig über die Browser-Sprachausgabe.
+Wer eigene Aufnahmen möchte, legt sie hier ab:
+
+  audio/laut-M.mp3      Laut eines Zeichens ("mmm")
+  audio/wort-HAUS.mp3   Ganzes Wort
+
+Dateien werden beim ersten Abspielen automatisch mit in den
+Offline-Cache aufgenommen. Fehlt eine Datei, spricht der Browser.
