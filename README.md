@@ -22,3 +22,8 @@ Der historische Quellstand **Buchstabenwald** ist unter [`Buchstabenwald/`](Buch
 ---
 GroTeck Hausmeisterservice | KiBi Spezial | Lern- und Leseprojekt | Öffentlich | 29.12.2026
 Dennis Christian Großer · ORCID 0009-0001-0727-9505 · Prüfstand: Originalcode übernommen; Logiktest bestanden; Browser- und Datenschutzprüfung offen.
+
+
+## KiBi Märchenwelt – Geschichten zum Staunen
+
+Kreativer Entwicklungszweig von Dennis Christian Großer (GroTeck Hausmeisterservice / KiBi Spezial), entstanden aus seinem eigenen Werdegang. Öffentliche Beispiele: [Der kleine lebende Algorithmus](https://www.youtube.com/watch?v=TanzExTV7CU) · [Märchenstunde](https://www.youtube.com/watch?v=SKmNtRturw0) · [GroTube84](https://www.youtube.com/@grotube84). Die Geschichten sind kreative Darstellungen; keine technische oder wissenschaftliche Demonstration. [Buchstabenwelt](https://github.com/dcgrosi/Buchstabenwelt) ist ein verwandter Lernzugang, nicht dieselbe App. Private Originale und weitere Entwürfe bleiben intern.
