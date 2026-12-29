@@ -3,6 +3,9 @@
 **Dennis Christian Großer**  
 ORCID: [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
 
+![GroTeck – Buchstabenwelt](GroTeck-Vorschau.png)
+
+
 GroTeck Hausmeisterservice | KiBi Spezial | Lern- und Leseprojekt | Öffentlich | 29.12.2026
 
 ## Idee
