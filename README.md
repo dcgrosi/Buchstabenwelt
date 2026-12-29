@@ -14,7 +14,7 @@ Der historische Quellstand **Buchstabenwald** ist unter [`Buchstabenwald/`](Buch
 **Datenschutz-Hinweis:** Keine echten Profil- oder Audioaufnahmen im übernommenen Archiv gefunden. Die App nutzt IndexedDB, optionale Mikrofonaufnahme, online verfügbare Browser-Spracherkennung und externe Fonts. Sprachverarbeitung kann browserabhängig extern stattfinden. Der Eltern-PIN ist kein Sicherheitsnachweis. Veröffentlichung des Quellstands bedeutet weder Freigabe privater Daten noch geprüften produktiven Einsatz mit Kindern. Keine neue Lizenz erteilt.
 
 ## Rückweg
-[GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) · [Forschungsprofil](https://orcid.org/0009-0001-0727-9505)
+[Öffentliche GroTeck-Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) · [Forschungsprofil](https://orcid.org/0009-0001-0727-9505)
 
 ---
 GroTeck Hausmeisterservice | KiBi Spezial | Lern- und Leseprojekt | Öffentlich | 29.12.2026
